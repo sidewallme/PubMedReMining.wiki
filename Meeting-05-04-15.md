@@ -1,3 +1,15 @@
+### Software  
+Github@PubMedReMining: https://github.com/sidewallme/PubMedReMining  
+Packages: Stanford NLP (POS tagging & Parser)  
+
+Arguments (change the public static variables in pubmedsearch.java):  
+    entity1   //First Entity, e.g. "diabetes"  
+    entity2   //Second Entity, e.g. "insulin"  
+    limit     //Maximum number of abstracts to search, e.g. 1000000  
+    qnumber   //Maximum number of related abstracts to process, e.g. 20000  
+
+Sample output for "diabetes" and "insulin": [link](https://github.com/sidewallme/PubMedReMining/blob/master/diabetes%2Binsulin%2Bres.txt)  
+
 ### Algorithm  
 
     RelationshipExtraction(Entity 1, Entity 2)  
