@@ -11,12 +11,12 @@ Algorithm
 
 Sample Result  
 
-[requiring/VBG]
+**[requiring/VBG]**  
 renal transplantation in patients with **insulin** requiring **diabetes** and renal failure [781807]  
 in contrast, addison's disease in type ii pga is associated with **insulin** requiring **diabetes** and/or autoimmune thyroid disease(s) [7024719]  
 over the last four years, we have done a prospective study of **insulin** requiring **diabetes** (ird) [1959482]  
     
-[controlled/VBN]  
+**[controlled/VBN]**  
 a quarter of the patients had decreased e rosettes: all of these had long-lasting, **insulin**-dependent, poorly controlled **diabetes** [316318]  
 **insulin** therapy controlled the **diabetes** mellitus [12002574]  
 a 55-year-old woman with a long-standing history of **diabetes** mellitus controlled with **insulin** was admitted under the medical unit to the royal sussex county hospital, brighton, on 27 december 1981, with a history of diarrhoea and anorexia of several weeks' duration [3968481]  
