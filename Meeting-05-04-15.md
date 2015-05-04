@@ -42,7 +42,7 @@ Pattern Set includes:
 * adherence of neutrophils from dogs with type i (**insulin-dependent**) **diabetes** mellitus controlled by **insulin** administration was compared with that from control dogs [3963556]  
 * twelve male patients (58 +/- 8 years, mean +/- sd), with at least a 10-year history of **diabetes** controlled by **insulin**, and seven age-matched controls (56 +/- 5 years, mean +/- sd) participated in this study [1984243]  
 
-### Word  
+### Work  
 1. Add direction vector  
 2. Consider synonyms  
 3. Consider tenses  
