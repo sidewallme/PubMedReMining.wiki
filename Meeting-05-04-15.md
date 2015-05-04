@@ -1,4 +1,4 @@
-### Software  
+### Software (in progress)  
 Github@PubMedReMining: https://github.com/sidewallme/PubMedReMining  
 Packages: Stanford NLP (POS tagging & Parser)  
 
