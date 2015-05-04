@@ -3,6 +3,7 @@ Github@PubMedReMining: https://github.com/sidewallme/PubMedReMining
 Packages: Stanford NLP (POS tagging & Parser)  
 
 Arguments (change the public static variables in pubmedsearch.java):  
+
     entity1   //First Entity, e.g. "diabetes"  
     entity2   //Second Entity, e.g. "insulin"  
     limit     //Maximum number of abstracts to search, e.g. 1000000  
