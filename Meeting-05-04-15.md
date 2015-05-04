@@ -12,15 +12,14 @@ Algorithm
 Sample Result  
 
 **[requiring/VBG]**  
-renal transplantation in patients with **insulin** requiring **diabetes** and renal failure [781807]  
-in contrast, addison's disease in type ii pga is associated with **insulin** requiring **diabetes** and/or autoimmune thyroid disease(s) [7024719]  
-over the last four years, we have done a prospective study of **insulin** requiring **diabetes** (ird) [1959482]  
+* renal transplantation in patients with **insulin** requiring **diabetes** and renal failure [781807]  
+* in contrast, addison's disease in type ii pga is associated with **insulin** requiring **diabetes** and/or autoimmune thyroid disease(s) [7024719]  
+* over the last four years, we have done a prospective study of **insulin** requiring **diabetes** (ird) [1959482]  
     
 **[controlled/VBN]**  
-a quarter of the patients had decreased e rosettes: all of these had long-lasting, **insulin**-dependent, poorly controlled **diabetes** [316318]  
-**insulin** therapy controlled the **diabetes** mellitus [12002574]  
-a 55-year-old woman with a long-standing history of **diabetes** mellitus controlled with **insulin** was admitted under the medical unit to the royal sussex county hospital, brighton, on 27 december 1981, with a history of diarrhoea and anorexia of several weeks' duration [3968481]  
-seven patients had **diabetes** controlled by **insulin** [3953953]  
-adherence of neutrophils from dogs with type i (**insulin-dependent**) **diabetes** mellitus controlled by **insulin** administration was compared with that from control dogs [3963556]  
-twelve male patients (58 +/- 8 years, mean +/- sd), with at least a 10-year history of **diabetes** controlled by **insulin**, and seven age-matched controls (56 +/- 5 years, mean +/- sd) participated in this study [1984243]  
-
+* a quarter of the patients had decreased e rosettes: all of these had long-lasting, **insulin**-dependent, poorly controlled **diabetes** [316318]  
+* **insulin** therapy controlled the **diabetes** mellitus [12002574]  
+* a 55-year-old woman with a long-standing history of **diabetes** mellitus controlled with **insulin** was admitted under the medical unit to the royal sussex county hospital, brighton, on 27 december 1981, with a history of diarrhoea and anorexia of several weeks' duration [3968481]  
+* seven patients had **diabetes** controlled by **insulin** [3953953]  
+* adherence of neutrophils from dogs with type i (**insulin-dependent**) **diabetes** mellitus controlled by **insulin** administration was compared with that from control dogs [3963556]  
+* twelve male patients (58 +/- 8 years, mean +/- sd), with at least a 10-year history of **diabetes** controlled by **insulin**, and seven age-matched controls (56 +/- 5 years, mean +/- sd) participated in this study [1984243]  
