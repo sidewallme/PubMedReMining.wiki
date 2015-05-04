@@ -1,4 +1,4 @@
-Algorithm  
+### Algorithm  
 
     RelationshipExtraction(Entity 1, Entity 2)  
         Dependency Parsing on a subset, get Pattern set P  
@@ -9,7 +9,12 @@ Algorithm
              END  
         END  
 
-Sample Result  
+### Explanation  
+Pattern Set includes:  
+1. Key Word: some words are not between E1, E2, but other location of the sentence  
+2. Phrase Pattern: e.g. [is/VBZ characterized/VBN by/IN]  
+
+### Sample Result  
 
 **[requiring/VBG]**  
 * renal transplantation in patients with **insulin** requiring **diabetes** and renal failure [781807]  
@@ -23,3 +28,8 @@ Sample Result
 * seven patients had **diabetes** controlled by **insulin** [3953953]  
 * adherence of neutrophils from dogs with type i (**insulin-dependent**) **diabetes** mellitus controlled by **insulin** administration was compared with that from control dogs [3963556]  
 * twelve male patients (58 +/- 8 years, mean +/- sd), with at least a 10-year history of **diabetes** controlled by **insulin**, and seven age-matched controls (56 +/- 5 years, mean +/- sd) participated in this study [1984243]  
+
+### Word  
+1. Add direction vector  
+2. Consider synonyms  
+3. Consider tenses  
